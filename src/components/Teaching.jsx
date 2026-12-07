@@ -15,7 +15,7 @@ const teachingApproach = [
   { title: 'Practical Learning', Icon: BookOpen },
   { title: 'Confidence Building', Icon: Target },
   { title: 'Personal Development', Icon: Sprout },
-  { title: 'Community Dialogue', Icon: BookOpen },
+  { title: 'Community Dialogues', Icon: BookOpen },
 ]
 
 export default function Teaching() {
