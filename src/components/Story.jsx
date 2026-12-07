@@ -32,7 +32,7 @@ const statistics = [
     Icon: Users,
   },
   {
-    value: '5',
+    value: '14',
     label: (
       <>
         Community Projects

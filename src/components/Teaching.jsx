@@ -15,6 +15,7 @@ const teachingApproach = [
   { title: 'Practical Learning', Icon: BookOpen },
   { title: 'Confidence Building', Icon: Target },
   { title: 'Personal Development', Icon: Sprout },
+  { title: 'Community Dialogue', Icon: BookOpen },
 ]
 
 export default function Teaching() {
@@ -43,7 +44,7 @@ export default function Teaching() {
           </div>
 
           <p className="teaching-description">
-            Through my teaching experience at Maratatu Primary School
+            Through my teaching experience within Schools in Kyangwali
             and my commitment to education, I aim to help learners
             develop their knowledge, confidence and potential. I believe
             that meaningful education goes beyond the classroom,

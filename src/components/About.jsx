@@ -62,7 +62,7 @@ export default function About() {
             I am Muganza Augustine Nchimiye, an educator, community
             leader, youth mentor, and football leader based in
             Kyangwali, Uganda. As Director of Finance and Operations
-            at the Community Development Association (CODA), I
+            at the Community Opportunities for Development Association (CODA), I
             contribute to community development while supporting
             young people through education, mentorship, financial
             literacy, and entrepreneurship. From the classroom to

@@ -37,7 +37,7 @@ export default function Hero() {
           transition={{ duration: 0.8 }}
         >
           <p className="hero-eyebrow">
-            EDUCATOR · COMMUNITY LEADER · YOUTH MENTOR
+            ENTERPRENUER · COMMUNITY BUILDER · YOUTH MENTOR · AND LEADER
           </p>
 
           <h1 className="hero-title">
